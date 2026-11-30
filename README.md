@@ -76,7 +76,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
-- [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev <sub><i>in review</i></sub>
+- [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
 <!-- upstream:end -->
 
 ## Experience
