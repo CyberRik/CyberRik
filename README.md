@@ -62,15 +62,18 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [docling#4636](https://github.com/docling-project/docling/pull/4636) `epub` Drop query and fragment from image src
 - [docling-core#854](https://github.com/docling-project/docling-core/pull/854) `chunker` Keep a table caption in the same window as its table <sub><i>in review</i></sub>
 - [docling-core#932](https://github.com/docling-project/docling-core/pull/932) `chunker` Only split Markdown tables by columns <sub><i>in review</i></sub>
+- [docling#5819](https://github.com/docling-project/docling/pull/5819) `dclx` Load a streamed archive like a file and leave no temp copy <sub><i>in review</i></sub>
 
 **[Feast](https://github.com/feast-dev)** <sub>LF AI & Data</sub>
 
 - [feast#6985](https://github.com/feast-dev/feast/pull/6985) Warm up the whole DynamoDB connection pool
+- [feast#7328](https://github.com/feast-dev/feast/pull/7328) `hbase` Keep online reads aligned with the requested entity keys <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
 - [meshery#22574](https://github.com/meshery/meshery/pull/22574) `Docs` Fix Helm Snapshot install URL and plugin usage
 - [meshery#23765](https://github.com/meshery/meshery/pull/23765) `Docker Extension` Don't hang token store and logout when no websocket client is connected
+- [meshery#25224](https://github.com/meshery/meshery/pull/25224) `Playground` Stop the nightly cleanup from deleting Pending pods in protected namespaces
 - [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
 - [meshery#23766](https://github.com/meshery/meshery/pull/23766) `Helm` Fix wrong service name and port in meshery chart NOTES, test hook, and quote env values <sub><i>in review</i></sub>
 - [meshery#23780](https://github.com/meshery/meshery/pull/23780) `Docker Extension` Serialize websocket writes and close the last token log leak in the proxy <sub><i>in review</i></sub>
