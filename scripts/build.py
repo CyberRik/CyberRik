@@ -21,6 +21,7 @@ ORGS = {
     "docling-project": ("Docling", "LF AI & Data"),
     "feast-dev": ("Feast", "LF AI & Data"),
     "meshery": ("Meshery", "CNCF"),
+    "vllm-project": ("vLLM", "PyTorch Foundation"),
 }
 
 QUERY = """
@@ -57,8 +58,8 @@ def fetch():
 def split_title(t):
     """'fix(epub): drop x' -> ('epub', 'Drop x'); '[Docs] Fix y' -> ('Docs', 'Fix y')."""
     tag = None
-    m = re.match(r"^\[([^\]]+)\]\s*", t)
-    if m:
+    # vLLM-style titles stack tags ("[Bugfix][Frontend] ..."): show the last, most specific one.
+    while m := re.match(r"^\[([^\]]+)\]\s*", t):
         tag, t = m.group(1), t[m.end():]
     m = re.match(r"^\w+(?:\(([^)]*)\))?!?:\s*", t)
     if m:

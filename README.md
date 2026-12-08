@@ -68,6 +68,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [feast#6985](https://github.com/feast-dev/feast/pull/6985) Warm up the whole DynamoDB connection pool
 - [feast#7328](https://github.com/feast-dev/feast/pull/7328) Keep HBase online reads aligned with the requested entity keys <sub><i>in review</i></sub>
+- [feast#7331](https://github.com/feast-dev/feast/pull/7331) Return partial rows and keep order in Hazelcast online reads <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
@@ -77,6 +78,10 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
 - [meshery#23766](https://github.com/meshery/meshery/pull/23766) `Helm` Fix wrong service name and port in meshery chart NOTES, test hook, and quote env values <sub><i>in review</i></sub>
 - [meshery#23780](https://github.com/meshery/meshery/pull/23780) `Docker Extension` Serialize websocket writes and close the last token log leak in the proxy <sub><i>in review</i></sub>
+
+**[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
+
+- [vllm#72911](https://github.com/vllm-project/vllm/pull/72911) `Frontend` Honor Cohere v2 thinking.token_budget <sub><i>in review</i></sub>
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
