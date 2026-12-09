@@ -60,14 +60,14 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [docling#4601](https://github.com/docling-project/docling/pull/4601) `html` Keep converting when a link or image points outside the base directory
 - [docling-serve#721](https://github.com/docling-project/docling-serve/pull/721) Point default_code_formula_preset at a real Docling preset
 - [docling#4636](https://github.com/docling-project/docling/pull/4636) `epub` Drop query and fragment from image src
+- [docling#5819](https://github.com/docling-project/docling/pull/5819) `dclx` Load a streamed archive like a file and leave no temp copy
 - [docling-core#854](https://github.com/docling-project/docling-core/pull/854) `chunker` Keep a table caption in the same window as its table <sub><i>in review</i></sub>
 - [docling-core#932](https://github.com/docling-project/docling-core/pull/932) `chunker` Only split Markdown tables by columns <sub><i>in review</i></sub>
-- [docling#5819](https://github.com/docling-project/docling/pull/5819) `dclx` Load a streamed archive like a file and leave no temp copy <sub><i>in review</i></sub>
 
 **[Feast](https://github.com/feast-dev)** <sub>LF AI & Data</sub>
 
 - [feast#6985](https://github.com/feast-dev/feast/pull/6985) Warm up the whole DynamoDB connection pool
-- [feast#7328](https://github.com/feast-dev/feast/pull/7328) Keep HBase online reads aligned with the requested entity keys <sub><i>in review</i></sub>
+- [feast#7328](https://github.com/feast-dev/feast/pull/7328) Keep HBase online reads aligned with the requested entity keys
 - [feast#7331](https://github.com/feast-dev/feast/pull/7331) Return partial rows and keep order in Hazelcast online reads <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
