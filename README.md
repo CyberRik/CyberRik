@@ -68,7 +68,8 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [feast#6985](https://github.com/feast-dev/feast/pull/6985) Warm up the whole DynamoDB connection pool
 - [feast#7328](https://github.com/feast-dev/feast/pull/7328) Keep HBase online reads aligned with the requested entity keys
-- [feast#7331](https://github.com/feast-dev/feast/pull/7331) Return partial rows and keep order in Hazelcast online reads <sub><i>in review</i></sub>
+- [feast#7331](https://github.com/feast-dev/feast/pull/7331) Return partial rows and keep order in Hazelcast online reads
+- [feast#7346](https://github.com/feast-dev/feast/pull/7346) Keep Elasticsearch online reads aligned with requested entity keys <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
