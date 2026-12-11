@@ -151,6 +151,7 @@ def card_lines(prs, data):
         ("title", "ritankar", "mondal"),
         ("rule", 15),
         ("kv", "Role", "AI engineer · LLM systems, retrieval, infra"),
+        ("kv", "Next", "Software Engineer @ Capital One · 2027"),
         ("kv", "Education", "B.Tech, IIT Madras · class of 2027"),
         ("kv", "Previously", "Otsuka (Tokyo) · Gravton Labs · OctonData"),
         ("kv", "Building", "Ancora · TinyServe"),

@@ -1,7 +1,7 @@
 <a href="https://ritankar-mondal.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
-    <img width="100%" src="assets/card-light.svg" alt="Ritankar Mondal. AI engineer working on LLM systems, retrieval and the runtimes under them. B.Tech at IIT Madras, previously at Otsuka Corporation in Tokyo." />
+    <img width="100%" src="assets/card-light.svg" alt="Ritankar Mondal. AI engineer working on LLM systems, retrieval and the runtimes under them. B.Tech at IIT Madras, incoming Software Engineer at Capital One (2027), previously at Otsuka Corporation in Tokyo." />
   </picture>
 </a>
 
@@ -27,7 +27,7 @@
 
 I build LLM applications, retrieval systems and the backend infrastructure they run on: tool-calling
 models, document intelligence, RAG pipelines, and execution runtimes. I work across the whole loop, from
-data curation and training to evaluation and deployment.
+data curation and training to evaluation and deployment. Joining Capital One as a Software Engineer in mid-2027.
 
 Most of my work comes back to **verification**. A system that claims fault tolerance should have a test that
 asserts it. A model that cites a statistic should be structurally unable to invent one. A benchmark is only
