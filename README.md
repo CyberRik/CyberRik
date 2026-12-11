@@ -82,7 +82,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
 
-- [vllm#72911](https://github.com/vllm-project/vllm/pull/72911) `Frontend` Honor Cohere v2 thinking.token_budget <sub><i>in review</i></sub>
+- [vllm#72911](https://github.com/vllm-project/vllm/pull/72911) `Frontend` Honor Cohere v2 thinking.token_budget
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
