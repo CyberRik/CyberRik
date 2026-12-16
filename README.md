@@ -71,6 +71,8 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [feast#7328](https://github.com/feast-dev/feast/pull/7328) Keep HBase online reads aligned with the requested entity keys
 - [feast#7331](https://github.com/feast-dev/feast/pull/7331) Return partial rows and keep order in Hazelcast online reads
 - [feast#7346](https://github.com/feast-dev/feast/pull/7346) Keep Elasticsearch online reads aligned with requested entity keys <sub><i>in review</i></sub>
+- [feast#7385](https://github.com/feast-dev/feast/pull/7385) Preserve partial rows and handle omitted features in Couchbase online reads <sub><i>in review</i></sub>
+- [feast#7386](https://github.com/feast-dev/feast/pull/7386) Respect requested features in MySQL online reads <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
