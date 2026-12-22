@@ -81,7 +81,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [meshery#25224](https://github.com/meshery/meshery/pull/25224) `Playground` Stop the nightly cleanup from deleting Pending pods in protected namespaces
 - [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
 - [meshery#23766](https://github.com/meshery/meshery/pull/23766) `Helm` Fix wrong service name and port in meshery chart NOTES, test hook, and quote env values <sub><i>in review</i></sub>
-- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `Docker Extension` Serialize websocket writes and close the last token log leak in the proxy <sub><i>in review</i></sub>
+- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Serialize proxy websocket writes and redact tokens in logs <sub><i>in review</i></sub>
 
 **[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
 
