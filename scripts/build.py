@@ -177,7 +177,7 @@ def card_lines(prs, data):
         ("kv2", "Merged PRs", f"{len(merged)} upstream", "In review", str(len(review))),
         ("kv2", "Contributions", f"{contrib:,} / year", "Repos", str(repos)),
         ("gap",),
-        ("kv", "Web", "ritankar-mondal.vercel.app"),
+        ("kv", "Web", "ritankarm.is-a.dev"),
         ("kv", "Email", "ritankarmondal123@gmail.com"),
         ("gap",),
         ("blocks",),

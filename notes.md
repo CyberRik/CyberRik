@@ -272,7 +272,7 @@ Timeline apps, architecture diagrams, and full case studies.
 Its content layer enforces an **authenticity rule**: unwritten fields hold a marker that renders as a visible
 gap, so the site can never quietly fill itself with plausible copy.
 
-[Explore the room ↗](https://ritankar-mondal.vercel.app/)
+[Explore the room ↗](https://ritankarm.is-a.dev/)
 
 ---
 

@@ -1,4 +1,4 @@
-<a href="https://ritankar-mondal.vercel.app/">
+<a href="https://ritankarm.is-a.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
     <img width="100%" src="assets/card-light.svg" alt="Ritankar Mondal. AI engineer working on LLM systems, retrieval and the runtimes under them. B.Tech at IIT Madras, incoming Software Engineer at Capital One (2027), previously at Otsuka Corporation in Tokyo." />
@@ -23,7 +23,7 @@
 
 </details>
 
-<p align="center"><sub><a href="https://ritankar-mondal.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:ritankarmondal123@gmail.com">Email</a> &nbsp;·&nbsp; <a href="notes.md">Engineering notes</a></sub></p>
+<p align="center"><sub><a href="https://ritankarm.is-a.dev/">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:ritankarmondal123@gmail.com">Email</a> &nbsp;·&nbsp; <a href="notes.md">Engineering notes</a></sub></p>
 
 I build LLM applications, retrieval systems and the backend infrastructure they run on: tool-calling
 models, document intelligence, RAG pipelines, and execution runtimes. I work across the whole loop, from
