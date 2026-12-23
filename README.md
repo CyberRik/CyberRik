@@ -80,21 +80,38 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [meshery#23765](https://github.com/meshery/meshery/pull/23765) `Docker Extension` Don't hang token store and logout when no websocket client is connected
 - [meshery#25224](https://github.com/meshery/meshery/pull/25224) `Playground` Stop the nightly cleanup from deleting Pending pods in protected namespaces
 - [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
-- [meshery#23766](https://github.com/meshery/meshery/pull/23766) `helm` Correct service names and commands in meshery chart NOTES and test <sub><i>in review</i></sub>
 - [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Serialize proxy websocket writes and redact tokens in logs <sub><i>in review</i></sub>
+- [meshery#26581](https://github.com/meshery/meshery/pull/26581) `Helm` Fix ingress URLs and LoadBalancer wording in meshery chart NOTES <sub><i>in review</i></sub>
 
 **[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
 
 - [vllm#72911](https://github.com/vllm-project/vllm/pull/72911) `Frontend` Honor Cohere v2 thinking.token_budget
-- [vllm#74724](https://github.com/vllm-project/vllm/pull/74724) `Reasoning` Detect </think> when BPE merges its edges <sub><i>in review</i></sub>
+- [vllm#74724](https://github.com/vllm-project/vllm/pull/74724) `Reasoning` Detect &lt;/think&gt; when BPE merges its edges <sub><i>in review</i></sub>
 
-**[is-a-dev](https://github.com/is-a-dev)**
+**[Kubernetes](https://github.com/kubernetes)** <sub>CNCF</sub>
 
-- [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
+- [kubernetes#145305](https://github.com/kubernetes/kubernetes/pull/145305) Validate --certificate-key before creating a token <sub><i>in review</i></sub>
+
+**[Kubernetes SIGs](https://github.com/kubernetes-sigs)** <sub>CNCF</sub>
+
+- [aws-load-balancer-controller#5022](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5022) Handle ALB redirect placeholders in ingress2gateway <sub><i>in review</i></sub>
+- [aws-load-balancer-controller#5023](https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/5023) Keep lbc-migrate attribute and parentRefs order stable <sub><i>in review</i></sub>
+
+**[Grafana](https://github.com/grafana)**
+
+- [grafana#141098](https://github.com/grafana/grafana/pull/141098) Update the breadcrumb when switching between tabs without a URL <sub><i>in review</i></sub>
+
+**[Apple](https://github.com/apple)**
+
+- [pkl#2087](https://github.com/apple/pkl/pull/2087) Quote the string `=` in YAML 1.1 compatible modes <sub><i>in review</i></sub>
 
 **[fossasia](https://github.com/fossasia)**
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark <sub><i>in review</i></sub>
+
+**[is-a-dev](https://github.com/is-a-dev)**
+
+- [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
 <!-- upstream:end -->
 
 ## Experience

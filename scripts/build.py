@@ -22,11 +22,16 @@ ORGS = {
     "feast-dev": ("Feast", "LF AI & Data"),
     "meshery": ("Meshery", "CNCF"),
     "vllm-project": ("vLLM", "PyTorch Foundation"),
+    "kubernetes": ("Kubernetes", "CNCF"),
+    "kubernetes-sigs": ("Kubernetes SIGs", "CNCF"),
+    "grafana": ("Grafana", ""),
+    "apple": ("Apple", ""),
 }
 
 QUERY = """
-query($q: String!) {
-  search(query: $q, type: ISSUE, first: 100) {
+query($q: String!, $after: String) {
+  search(query: $q, type: ISSUE, first: 100, after: $after) {
+    pageInfo { hasNextPage endCursor }
     nodes { ... on PullRequest {
       number title url state merged mergedAt createdAt
       repository { name nameWithOwner stargazerCount owner { login } }
@@ -40,9 +45,9 @@ query($q: String!) {
 """ % USER
 
 
-def fetch():
+def fetch_page(after):
     token = os.environ["GITHUB_TOKEN"]
-    body = json.dumps({"query": QUERY, "variables": {"q": f"author:{USER} is:pr -user:{USER}"}})
+    body = json.dumps({"query": QUERY, "variables": {"q": f"author:{USER} is:pr -user:{USER}", "after": after}})
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=body.encode(),
@@ -53,6 +58,15 @@ def fetch():
     if "errors" in data:
         raise SystemExit(data["errors"])
     return data["data"]
+
+
+def fetch():
+    """All pages of the PR search; the profile totals come from the first one."""
+    data = page = fetch_page(None)
+    while page["search"]["pageInfo"]["hasNextPage"]:
+        page = fetch_page(page["search"]["pageInfo"]["endCursor"])
+        data["search"]["nodes"] += page["search"]["nodes"]
+    return data
 
 
 def split_title(t):
@@ -76,6 +90,7 @@ def upstream_prs(data):
     order = list(ORGS)
     prs.sort(key=lambda p: (
         order.index(p["repository"]["owner"]["login"]) if p["repository"]["owner"]["login"] in order else 99,
+        p["repository"]["owner"]["login"],
         not p["merged"],
         p["mergedAt"] or p["createdAt"],
     ))
@@ -95,7 +110,7 @@ def render_list(prs):
         status = "" if p["merged"] else " <sub><i>in review</i></sub>"
         tag, title = split_title(p["title"])
         tag = f"`{tag}` " if tag else ""
-        out.append(f"- [{ref}]({p['url']}) {tag}{title}{status}")
+        out.append(f"- [{ref}]({p['url']}) {tag}{html.escape(title, quote=False)}{status}")
     return "\n".join(out).strip()
 
 
