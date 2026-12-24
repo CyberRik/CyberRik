@@ -80,7 +80,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [meshery#23765](https://github.com/meshery/meshery/pull/23765) `Docker Extension` Don't hang token store and logout when no websocket client is connected
 - [meshery#25224](https://github.com/meshery/meshery/pull/25224) `Playground` Stop the nightly cleanup from deleting Pending pods in protected namespaces
 - [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
-- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Serialize proxy websocket writes and redact tokens in logs <sub><i>in review</i></sub>
+- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Harden websocket writes and redact tokens in proxy logs <sub><i>in review</i></sub>
 - [meshery#26581](https://github.com/meshery/meshery/pull/26581) `Helm` Fix ingress URLs and LoadBalancer wording in meshery chart NOTES <sub><i>in review</i></sub>
 
 **[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
