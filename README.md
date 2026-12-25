@@ -90,7 +90,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[Kubernetes](https://github.com/kubernetes)** <sub>CNCF</sub>
 
-- [kubernetes#145305](https://github.com/kubernetes/kubernetes/pull/145305) Validate --certificate-key before creating a token <sub><i>in review</i></sub>
+- [kubernetes#145305](https://github.com/kubernetes/kubernetes/pull/145305) Validate --certificate-key before creating a token
 
 **[Kubernetes SIGs](https://github.com/kubernetes-sigs)** <sub>CNCF</sub>
 
