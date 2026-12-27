@@ -107,7 +107,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[fossasia](https://github.com/fossasia)**
 
-- [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark <sub><i>in review</i></sub>
+- [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
