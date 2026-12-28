@@ -99,7 +99,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[Grafana](https://github.com/grafana)**
 
-- [grafana#141098](https://github.com/grafana/grafana/pull/141098) Update the breadcrumb when switching between tabs without a URL <sub><i>in review</i></sub>
+- [grafana#141098](https://github.com/grafana/grafana/pull/141098) Update the breadcrumb when switching between tabs without a URL
 
 **[Apple](https://github.com/apple)**
 
