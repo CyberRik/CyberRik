@@ -26,6 +26,7 @@ ORGS = {
     "kubernetes-sigs": ("Kubernetes SIGs", "CNCF"),
     "grafana": ("Grafana", ""),
     "apple": ("Apple", ""),
+    "fossasia": ("FOSSASIA", ""),
 }
 
 QUERY = """
@@ -150,6 +151,7 @@ THEMES = {
                   blocks=("#0b4a33", "#14845a", "#1a7f5a", "#26a269", "#3FCF8E", "#a7f3d0")),
 }
 KEY_W = 15
+VALUE_W = 45  # characters that fit beside a key before the card edge
 FONT = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 PROMPT = "ritankar@mondal:~$ "
 COMMAND = "neofetch"
@@ -170,7 +172,7 @@ def card_lines(prs, data):
         ("kv", "Education", "B.Tech, IIT Madras · class of 2027"),
         ("kv", "Previously", "Otsuka (Tokyo) · Gravton Labs · OctonData"),
         ("kv", "Building", "Ancora · TinyServe"),
-        ("kv", "Upstream", " · ".join(names)),
+        *wrapped("Upstream", names),
         ("kv", "Languages", "Python · C++ · TypeScript"),
         ("kv", "Tools", "PyTorch · Temporal · Ray · FastAPI · OTel"),
         ("gap",),
@@ -182,6 +184,18 @@ def card_lines(prs, data):
         ("gap",),
         ("blocks",),
     ]
+
+
+def wrapped(key, items):
+    """A "kv" line, continued on "more" lines when the items don't fit the card."""
+    rows = [""]
+    for item in items:
+        joined = f"{rows[-1]} · {item}" if rows[-1] else item
+        if rows[-1] and len(joined) > VALUE_W:
+            rows.append(item)
+        else:
+            rows[-1] = joined
+    return [("kv", key, rows[0]), *(("more", row) for row in rows[1:])]
 
 
 def leader(key, width=KEY_W):
@@ -245,6 +259,9 @@ def render_card(lines, theme):
             _, k, v = ln
             rows.append(f'<text x="{x}" y="{y}"{r}><tspan fill="{c["key"]}">{e(k)}</tspan>'
                         f'<tspan fill="{c["dim"]}">{leader(k)}</tspan><tspan fill="{c["fg"]}">{e(v)}</tspan></text>')
+        elif kind == "more":
+            indent = " " * (KEY_W + 1)
+            rows.append(f'<text x="{x}" y="{y}"{r} fill="{c["fg"]}">{indent}{e(ln[1])}</text>')
         elif kind == "kv2":
             _, k, v, k2, v2 = ln
             left = f"{k}{leader(k)}{v}"

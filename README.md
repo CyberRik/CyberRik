@@ -73,6 +73,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [feast#7388](https://github.com/feast-dev/feast/pull/7388) Respect requested features in MySQL online reads
 - [feast#7387](https://github.com/feast-dev/feast/pull/7387) Preserve partial rows and handle omitted features in Couchbase online reads
 - [feast#7346](https://github.com/feast-dev/feast/pull/7346) Keep Elasticsearch online reads aligned with requested entity keys
+- [feast#7542](https://github.com/feast-dev/feast/pull/7542) Keep Faiss rows readable after a partial apply <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
@@ -104,8 +105,9 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 **[Apple](https://github.com/apple)**
 
 - [pkl#2087](https://github.com/apple/pkl/pull/2087) Quote the string `=` in YAML 1.1 compatible modes <sub><i>in review</i></sub>
+- [pkl#2094](https://github.com/apple/pkl/pull/2094) Fix `@` and `)` in glob patterns <sub><i>in review</i></sub>
 
-**[fossasia](https://github.com/fossasia)**
+**[FOSSASIA](https://github.com/fossasia)**
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
