@@ -1,4 +1,4 @@
-<a href="https://ritankarm.is-a.dev/">
+<a href="https://ritankarm.is-a.dev/brief">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg" />
     <img width="100%" src="assets/card-light.svg" alt="Ritankar Mondal. AI engineer working on LLM systems, retrieval and the runtimes under them. B.Tech at IIT Madras, incoming Software Engineer at Capital One (2027), previously at Otsuka Corporation in Tokyo." />
