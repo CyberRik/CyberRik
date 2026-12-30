@@ -91,6 +91,14 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [vllm#72911](https://github.com/vllm-project/vllm/pull/72911) `Frontend` Honor Cohere v2 thinking.token_budget
 - [vllm#74724](https://github.com/vllm-project/vllm/pull/74724) `Reasoning` Detect &lt;/think&gt; when BPE merges its edges <sub><i>in review</i></sub>
 
+**[Ray](https://github.com/ray-project)** <sub>PyTorch Foundation</sub>
+
+- [ray#69554](https://github.com/ray-project/ray/pull/69554) `Data` Fix integer `//` and `%` raising on large values in expressions <sub><i>in review</i></sub>
+
+**[Hugging Face](https://github.com/huggingface)**
+
+- [transformers#52508](https://github.com/huggingface/transformers/pull/52508) Fix Trainer training past max_steps when resuming a finished run <sub><i>in review</i></sub>
+
 **[Kubernetes](https://github.com/kubernetes)** <sub>CNCF</sub>
 
 - [kubernetes#145305](https://github.com/kubernetes/kubernetes/pull/145305) Validate --certificate-key before creating a token
@@ -113,17 +121,9 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
-**[huggingface](https://github.com/huggingface)**
-
-- [transformers#52508](https://github.com/huggingface/transformers/pull/52508) Fix Trainer training past max_steps when resuming a finished run <sub><i>in review</i></sub>
-
 **[is-a-dev](https://github.com/is-a-dev)**
 
 - [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
-
-**[ray-project](https://github.com/ray-project)**
-
-- [ray#69554](https://github.com/ray-project/ray/pull/69554) `Data` Fix integer `//` and `%` raising on large values in expressions <sub><i>in review</i></sub>
 <!-- upstream:end -->
 
 ## Experience
