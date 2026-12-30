@@ -22,6 +22,8 @@ ORGS = {
     "feast-dev": ("Feast", "LF AI & Data"),
     "meshery": ("Meshery", "CNCF"),
     "vllm-project": ("vLLM", "PyTorch Foundation"),
+    "ray-project": ("Ray", "PyTorch Foundation"),
+    "huggingface": ("Hugging Face", ""),
     "kubernetes": ("Kubernetes", "CNCF"),
     "kubernetes-sigs": ("Kubernetes SIGs", "CNCF"),
     "grafana": ("Grafana", ""),
