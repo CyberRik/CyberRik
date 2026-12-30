@@ -64,6 +64,8 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [docling#5819](https://github.com/docling-project/docling/pull/5819) `dclx` Load a streamed archive like a file and leave no temp copy
 - [docling-core#854](https://github.com/docling-project/docling-core/pull/854) `chunker` Keep a table caption in the same window as its table <sub><i>in review</i></sub>
 - [docling-core#932](https://github.com/docling-project/docling-core/pull/932) `chunker` Only split Markdown tables by columns <sub><i>in review</i></sub>
+- [docling#6432](https://github.com/docling-project/docling/pull/6432) `html` Restore the hierarchy level after a details or footer with a heading <sub><i>in review</i></sub>
+- [docling#6433](https://github.com/docling-project/docling/pull/6433) `latex` Keep footnotes of table cells out of the cell value <sub><i>in review</i></sub>
 
 **[Feast](https://github.com/feast-dev)** <sub>LF AI & Data</sub>
 
@@ -111,9 +113,17 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
+**[huggingface](https://github.com/huggingface)**
+
+- [transformers#52508](https://github.com/huggingface/transformers/pull/52508) Fix Trainer training past max_steps when resuming a finished run <sub><i>in review</i></sub>
+
 **[is-a-dev](https://github.com/is-a-dev)**
 
 - [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
+
+**[ray-project](https://github.com/ray-project)**
+
+- [ray#69554](https://github.com/ray-project/ray/pull/69554) `Data` Fix integer `//` and `%` raising on large values in expressions <sub><i>in review</i></sub>
 <!-- upstream:end -->
 
 ## Experience
