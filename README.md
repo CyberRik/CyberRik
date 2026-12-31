@@ -97,7 +97,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[Hugging Face](https://github.com/huggingface)**
 
-- [transformers#52508](https://github.com/huggingface/transformers/pull/52508) Fix Trainer training past max_steps when resuming a finished run <sub><i>in review</i></sub>
+- [transformers#52508](https://github.com/huggingface/transformers/pull/52508) Fix Trainer training past max_steps when resuming a finished run
 
 **[Kubernetes](https://github.com/kubernetes)** <sub>CNCF</sub>
 
