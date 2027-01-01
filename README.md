@@ -76,14 +76,15 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [feast#7387](https://github.com/feast-dev/feast/pull/7387) Preserve partial rows and handle omitted features in Couchbase online reads
 - [feast#7346](https://github.com/feast-dev/feast/pull/7346) Keep Elasticsearch online reads aligned with requested entity keys
 - [feast#7542](https://github.com/feast-dev/feast/pull/7542) Keep Faiss rows readable after a partial apply <sub><i>in review</i></sub>
+- [feast#7614](https://github.com/feast-dev/feast/pull/7614) Delete Couchbase data of removed feature views <sub><i>in review</i></sub>
 
 **[Meshery](https://github.com/meshery)** <sub>CNCF</sub>
 
 - [meshery#22574](https://github.com/meshery/meshery/pull/22574) `Docs` Fix Helm Snapshot install URL and plugin usage
 - [meshery#23765](https://github.com/meshery/meshery/pull/23765) `Docker Extension` Don't hang token store and logout when no websocket client is connected
 - [meshery#25224](https://github.com/meshery/meshery/pull/25224) `Playground` Stop the nightly cleanup from deleting Pending pods in protected namespaces
-- [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons <sub><i>in review</i></sub>
-- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Harden websocket writes and redact tokens in proxy logs <sub><i>in review</i></sub>
+- [meshery#23764](https://github.com/meshery/meshery/pull/23764) `Docker Extension` Remove dead service mesh adapter code and unused icons
+- [meshery#23780](https://github.com/meshery/meshery/pull/23780) `docker-extension` Harden websocket writes and redact tokens in proxy logs
 - [meshery#26581](https://github.com/meshery/meshery/pull/26581) `Helm` Fix ingress URLs and LoadBalancer wording in meshery chart NOTES <sub><i>in review</i></sub>
 
 **[vLLM](https://github.com/vllm-project)** <sub>PyTorch Foundation</sub>
@@ -121,9 +122,21 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
+**[egoist](https://github.com/egoist)**
+
+- [mygo#5171](https://github.com/egoist/mygo/pull/5171) `ui/richtext` Keep the fragment of links pasted as RTF <sub><i>in review</i></sub>
+
+**[home-assistant](https://github.com/home-assistant)**
+
+- [core#200986](https://github.com/home-assistant/core/pull/200986) Keep SwitchBot Cloud Plug Mini readings after a webhook <sub><i>in review</i></sub>
+
 **[is-a-dev](https://github.com/is-a-dev)**
 
 - [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
+
+**[milvus-io](https://github.com/milvus-io)**
+
+- [pymilvus#4074](https://github.com/milvus-io/pymilvus/pull/4074) Honor partition_name in AsyncMilvusClient.get_load_state <sub><i>in review</i></sub>
 <!-- upstream:end -->
 
 ## Experience
