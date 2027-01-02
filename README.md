@@ -151,10 +151,6 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 **[n8n](https://github.com/n8n-io)**
 
 - [n8n#49136](https://github.com/n8n-io/n8n/pull/49136) `Affinity Node` Return all pages when Return All is on <sub><i>in review</i></sub>
-
-**[is-a-dev](https://github.com/is-a-dev)**
-
-- [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
 <!-- upstream:end -->
 
 ## Experience

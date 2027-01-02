@@ -15,6 +15,7 @@ from pathlib import Path
 USER = "CyberRik"
 ROOT = Path(__file__).resolve().parent.parent
 MIN_STARS = 200  # an upstream project, not a friend's or a hackathon repo
+SKIP = {"is-a-dev/register"}  # a domain registration, not a contribution
 
 # Display names for upstream organisations, in the order they should appear.
 ORGS = {
@@ -94,6 +95,7 @@ def upstream_prs(data):
     prs = [
         p for p in data["search"]["nodes"]
         if p and p["repository"]["stargazerCount"] >= MIN_STARS
+        and p["repository"]["nameWithOwner"] not in SKIP
         and (p["merged"] or p["state"] == "OPEN")
     ]
     order = list(ORGS)
