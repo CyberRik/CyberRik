@@ -27,8 +27,14 @@ ORGS = {
     "kubernetes": ("Kubernetes", "CNCF"),
     "kubernetes-sigs": ("Kubernetes SIGs", "CNCF"),
     "grafana": ("Grafana", ""),
+    "home-assistant": ("Home Assistant", "Open Home Foundation"),
+    "apache": ("Apache Airflow", "Apache Software Foundation"),
+    "mne-tools": ("MNE-Python", ""),
     "apple": ("Apple", ""),
     "fossasia": ("FOSSASIA", ""),
+    "egoist": ("MyGo", ""),
+    "milvus-io": ("Milvus", "LF AI & Data"),
+    "n8n-io": ("n8n", ""),
 }
 
 QUERY = """

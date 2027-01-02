@@ -113,6 +113,24 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [grafana#141098](https://github.com/grafana/grafana/pull/141098) Update the breadcrumb when switching between tabs without a URL
 
+**[Home Assistant](https://github.com/home-assistant)** <sub>Open Home Foundation</sub>
+
+- [core#200986](https://github.com/home-assistant/core/pull/200986) Keep SwitchBot Cloud Plug Mini readings after a webhook
+- [core#200989](https://github.com/home-assistant/core/pull/200989) Accept boolean Plug Mini warnings in SwitchBot Cloud
+- [core#201075](https://github.com/home-assistant/core/pull/201075) Keep the VEDO PIN when reauthenticating Comelit <sub><i>in review</i></sub>
+- [core#201090](https://github.com/home-assistant/core/pull/201090) Redact the VEDO PIN in Comelit diagnostics <sub><i>in review</i></sub>
+
+**[Apache Airflow](https://github.com/apache)** <sub>Apache Software Foundation</sub>
+
+- [airflow#80360](https://github.com/apache/airflow/pull/80360) Fix JiraTicketSensor never matching fixVersions and components <sub><i>in review</i></sub>
+- [airflow#80361](https://github.com/apache/airflow/pull/80361) Fix SFTPOperator ignoring remote_host when sftp_hook is given <sub><i>in review</i></sub>
+- [airflow#80362](https://github.com/apache/airflow/pull/80362) Fix DockerSwarmOperator with retrieve_output failing on success and passing on failure <sub><i>in review</i></sub>
+
+**[MNE-Python](https://github.com/mne-tools)**
+
+- [mne-python#14850](https://github.com/mne-tools/mne-python/pull/14850) Fix reading of NEDF files <sub><i>in review</i></sub>
+- [mne-python#14851](https://github.com/mne-tools/mne-python/pull/14851) Fix durations of BOXY markers <sub><i>in review</i></sub>
+
 **[Apple](https://github.com/apple)**
 
 - [pkl#2087](https://github.com/apple/pkl/pull/2087) Quote the string `=` in YAML 1.1 compatible modes <sub><i>in review</i></sub>
@@ -122,22 +140,21 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 - [voxbento#1646](https://github.com/fossasia/voxbento/pull/1646) `transcription` End chunked captions at a danda or Arabic-script sentence mark
 
-**[egoist](https://github.com/egoist)**
+**[MyGo](https://github.com/egoist)**
 
 - [mygo#5171](https://github.com/egoist/mygo/pull/5171) `ui/richtext` Keep the fragment of links pasted as RTF
 
-**[home-assistant](https://github.com/home-assistant)**
+**[Milvus](https://github.com/milvus-io)** <sub>LF AI & Data</sub>
 
-- [core#200986](https://github.com/home-assistant/core/pull/200986) Keep SwitchBot Cloud Plug Mini readings after a webhook
-- [core#200989](https://github.com/home-assistant/core/pull/200989) Accept boolean Plug Mini warnings in SwitchBot Cloud
+- [pymilvus#4074](https://github.com/milvus-io/pymilvus/pull/4074) Honor partition_name in AsyncMilvusClient.get_load_state <sub><i>in review</i></sub>
+
+**[n8n](https://github.com/n8n-io)**
+
+- [n8n#49136](https://github.com/n8n-io/n8n/pull/49136) `Affinity Node` Return all pages when Return All is on <sub><i>in review</i></sub>
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
 - [register#63239](https://github.com/is-a-dev/register/pull/63239) Register ritankarm.is-a.dev
-
-**[milvus-io](https://github.com/milvus-io)**
-
-- [pymilvus#4074](https://github.com/milvus-io/pymilvus/pull/4074) Honor partition_name in AsyncMilvusClient.get_load_state <sub><i>in review</i></sub>
 <!-- upstream:end -->
 
 ## Experience
