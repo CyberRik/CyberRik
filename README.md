@@ -128,8 +128,8 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 
 **[home-assistant](https://github.com/home-assistant)**
 
-- [core#200986](https://github.com/home-assistant/core/pull/200986) Keep SwitchBot Cloud Plug Mini readings after a webhook <sub><i>in review</i></sub>
-- [core#200989](https://github.com/home-assistant/core/pull/200989) Accept boolean Plug Mini warnings in SwitchBot Cloud <sub><i>in review</i></sub>
+- [core#200986](https://github.com/home-assistant/core/pull/200986) Keep SwitchBot Cloud Plug Mini readings after a webhook
+- [core#200989](https://github.com/home-assistant/core/pull/200989) Accept boolean Plug Mini warnings in SwitchBot Cloud
 
 **[is-a-dev](https://github.com/is-a-dev)**
 
