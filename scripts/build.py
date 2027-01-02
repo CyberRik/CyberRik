@@ -38,6 +38,16 @@ ORGS = {
     "n8n-io": ("n8n", ""),
 }
 
+# Merged PRs shown above the full list, in this order.
+HIGHLIGHTS = [
+    "kubernetes/kubernetes#145305",
+    "vllm-project/vllm#72911",
+    "huggingface/transformers#52508",
+    "docling-project/docling#4601",
+    "feast-dev/feast#6985",
+    "meshery/meshery#25224",
+]
+
 QUERY = """
 query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
@@ -123,6 +133,24 @@ def render_list(prs):
         tag = f"`{tag}` " if tag else ""
         out.append(f"- [{ref}]({p['url']}) {tag}{html.escape(title, quote=False)}{status}")
     return "\n".join(out).strip()
+
+
+def render_upstream(prs):
+    """A one-line summary and the highlights; the full list stays folded below them."""
+    merged = {f"{p['repository']['nameWithOwner']}#{p['number']}": p for p in prs if p["merged"]}
+    picks = [merged[ref] for ref in HIGHLIGHTS if ref in merged]
+    owners = list(dict.fromkeys(p["repository"]["owner"]["login"] for p in [*picks, *merged.values()]))
+    names = [ORGS.get(o, (o,))[0] for o in owners]
+    shown = ", ".join(names[:8]) + (" and more" if len(names) > 8 else "")
+    out = [f"**{len(merged)} merged pull requests** across {shown}. A few of them:\n"]
+    for p in picks:
+        name = ORGS[p["repository"]["owner"]["login"]][0]
+        title = html.escape(split_title(p["title"])[1], quote=False)
+        out.append(f"- **{name}**: {title} ([#{p['number']}]({p['url']}))")
+    out.append(f"\n<details>\n<summary>All {len(merged)} merged and {len(prs) - len(merged)} in review</summary>\n<br/>\n")
+    out.append(render_list(prs))
+    out.append("\n</details>")
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- card
@@ -328,7 +356,7 @@ def main():
 
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
-    block = f"<!-- upstream:start -->\n{render_list(prs)}\n<!-- upstream:end -->"
+    block = f"<!-- upstream:start -->\n{render_upstream(prs)}\n<!-- upstream:end -->"
     text = re.sub(r"<!-- upstream:start -->.*?<!-- upstream:end -->", lambda _: block, text, flags=re.S)
     readme.write_text(text, encoding="utf-8", newline="\n")
 

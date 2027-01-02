@@ -46,6 +46,18 @@ worth the things it holds fixed.
 
 How each one was built, including what failed first: **[notes.md](notes.md)**.
 
+## Experience
+
+- **Otsuka Corporation**, Tokyo · AI/ML engineer intern · *2026*<br/>Trained the tool-calling model and designed the platform it runs inside. The only student selected from IIT Madras.
+- **Gravton Labs**, remote · AI engineer intern · *2026*<br/>Owned the crawl and citation-attribution layer of a GEO visibility platform, and migrated its backend to FastAPI.
+- **OctonData**, remote · software engineer intern · *2025*<br/>Built a document-intelligence platform on GCP, shipped to 10+ U.S. CPA firms, which cut manual review by 40%+.
+- **Tecnod8.ai**, remote · ML intern · *2025*<br/>Multilingual document parsing, including RTL and Devanagari scripts.
+
+## Publications
+
+- **Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher.** Ritankar Mondal, Kanishk Sagar. arXiv preprint, 2026. [arXiv:2612.09011](https://arxiv.org/abs/2612.09011)
+- **One Quantized File Is One Draw: Calibration Variability in Language Model Safety Evaluation.** Ritankar Mondal. Preprint, Zenodo, 2026. [doi:10.5281/zenodo.25542889](https://doi.org/10.5281/zenodo.25542889)
+
 ## Open source
 
 <p>
@@ -55,6 +67,19 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 </p>
 
 <!-- upstream:start -->
+**25 merged pull requests** across Kubernetes, vLLM, Hugging Face, Docling, Feast, Meshery, Grafana, Home Assistant and more. A few of them:
+
+- **Kubernetes**: Validate --certificate-key before creating a token ([#145305](https://github.com/kubernetes/kubernetes/pull/145305))
+- **vLLM**: Honor Cohere v2 thinking.token_budget ([#72911](https://github.com/vllm-project/vllm/pull/72911))
+- **Hugging Face**: Fix Trainer training past max_steps when resuming a finished run ([#52508](https://github.com/huggingface/transformers/pull/52508))
+- **Docling**: Keep converting when a link or image points outside the base directory ([#4601](https://github.com/docling-project/docling/pull/4601))
+- **Feast**: Warm up the whole DynamoDB connection pool ([#6985](https://github.com/feast-dev/feast/pull/6985))
+- **Meshery**: Stop the nightly cleanup from deleting Pending pods in protected namespaces ([#25224](https://github.com/meshery/meshery/pull/25224))
+
+<details>
+<summary>All 25 merged and 22 in review</summary>
+<br/>
+
 **[Docling](https://github.com/docling-project)** <sub>LF AI & Data</sub>
 
 - [docling#4602](https://github.com/docling-project/docling/pull/4602) `epub` Resolve single-quoted and percent-escaped image sources
@@ -125,6 +150,7 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 - [airflow#80360](https://github.com/apache/airflow/pull/80360) Fix JiraTicketSensor never matching fixVersions and components <sub><i>in review</i></sub>
 - [airflow#80361](https://github.com/apache/airflow/pull/80361) Fix SFTPOperator ignoring remote_host when sftp_hook is given <sub><i>in review</i></sub>
 - [airflow#80362](https://github.com/apache/airflow/pull/80362) Fix DockerSwarmOperator with retrieve_output failing on success and passing on failure <sub><i>in review</i></sub>
+- [airflow#80377](https://github.com/apache/airflow/pull/80377) Fix JiraOperator failing when get_jira_resource_method is an operator <sub><i>in review</i></sub>
 
 **[MNE-Python](https://github.com/mne-tools)**
 
@@ -151,19 +177,9 @@ How each one was built, including what failed first: **[notes.md](notes.md)**.
 **[n8n](https://github.com/n8n-io)**
 
 - [n8n#49136](https://github.com/n8n-io/n8n/pull/49136) `Affinity Node` Return all pages when Return All is on <sub><i>in review</i></sub>
+
+</details>
 <!-- upstream:end -->
-
-## Experience
-
-- **Otsuka Corporation**, Tokyo · AI/ML engineer intern · *2026*<br/>Trained the tool-calling model and designed the platform it runs inside. The only student selected from IIT Madras.
-- **Gravton Labs**, remote · AI engineer intern · *2026*<br/>Owned the crawl and citation-attribution layer of a GEO visibility platform, and migrated its backend to FastAPI.
-- **OctonData**, remote · software engineer intern · *2025*<br/>Built a document-intelligence platform on GCP, shipped to 10+ U.S. CPA firms, which cut manual review by 40%+.
-- **Tecnod8.ai**, remote · ML intern · *2025*<br/>Multilingual document parsing, including RTL and Devanagari scripts.
-
-## Publications
-
-- **Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher.** Ritankar Mondal, Kanishk Sagar. arXiv preprint, 2026. [arXiv:2612.09011](https://arxiv.org/abs/2612.09011)
-- **One Quantized File Is One Draw: Calibration Variability in Language Model Safety Evaluation.** Ritankar Mondal. Preprint, Zenodo, 2026. [doi:10.5281/zenodo.25542889](https://doi.org/10.5281/zenodo.25542889)
 
 ## Recognition
 
